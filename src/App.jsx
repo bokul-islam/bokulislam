@@ -1,9 +1,7 @@
 import confetti from "canvas-confetti";
 import {
   ArrowUpRight,
-  Code2,
-  Github,
-  Linkedin,
+  Terminal,
   Mail,
   MapPin,
   Rocket,
@@ -59,7 +57,7 @@ const projects = [
 
 const services = [
   {
-    icon: Code2,
+    icon: Terminal,
     title: "Web Development",
     desc: "React, WordPress and Shopify builds that are fast, responsive and conversion-focused.",
   },
@@ -140,8 +138,8 @@ export default function App() {
               </button>
             </div>
             <div className="mt-9 flex items-center gap-5 text-slate-300">
-              <a aria-label="GitHub" className="transition hover:text-white" href="https://github.com/bokul-islam" target="_blank" rel="noreferrer"><Github /></a>
-              <a aria-label="LinkedIn" className="transition hover:text-white" href="https://www.linkedin.com/in/bokul-islam-40a392191" target="_blank" rel="noreferrer"><Linkedin /></a>
+              <a aria-label="GitHub" className="rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-sm font-bold transition hover:bg-white/10 hover:text-white" href="https://github.com/bokul-islam" target="_blank" rel="noreferrer">GitHub ↗</a>
+              <a aria-label="LinkedIn" className="rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-sm font-bold transition hover:bg-white/10 hover:text-white" href="https://www.linkedin.com/in/bokul-islam-40a392191" target="_blank" rel="noreferrer">LinkedIn ↗</a>
               <a aria-label="Email" className="transition hover:text-white" href="mailto:bokulislam873@gmail.com"><Mail /></a>
               <span className="inline-flex items-center gap-1.5 text-sm"><MapPin size={16} /> Mirpur, Dhaka, Bangladesh</span>
             </div>
